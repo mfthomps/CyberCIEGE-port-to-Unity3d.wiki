@@ -12,5 +12,8 @@ Just a temp page to illustrate how to click through a scenario.
 * Then left-click on the User in the scene to assign the workstation to a user.
 * Repeat above steps buy a workstation for the second user
   * Both users should have a giant desktop PC next to them
+* Right-click on a PCs to display the menu
+* Click on Networks->Connect->LAN1
+* Repeat for second PC
 
 
