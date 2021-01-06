@@ -1,3 +1,16 @@
 Just a temp page to illustrate how to click through a scenario.
 
+* Play the `player2` scene.
+* Click the `Browse` button to select the folder containing the CyberCIEGE installed application.
+* Select
+  * Campaign: `Starting Scenarios`
+  * Scenario: `Introduction Scenario`
+* Hit Play
+* Hit the `U` key to display a User in the scene
+* Right click on the background to display the Menu.
+* Click Buy->Workstations->Blato Desktop Select
+* Then left-click on the User in the scene to assign the workstation to a user.
+* Repeat above steps buy a workstation for the second user
+  * Both users should have a giant desktop PC next to them
+
 
