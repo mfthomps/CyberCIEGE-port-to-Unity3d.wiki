@@ -15,5 +15,6 @@ Just a temp page to illustrate how to click through a scenario.
 * Right-click on a PCs to display the menu
 * Click on Networks->Connect->LAN1
 * Repeat for second PC
-
+* Right-click to display the Menu
+  * Select Hire->Larry to hire an IT guy
 
