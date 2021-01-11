@@ -23,4 +23,6 @@ Just a temp page to illustrate how to click through a scenario.
 * Select the second workstation and enable the same policy.
 * When prompted, Configure both PC's to enable the `NoExternalSoftware` policy.
 
+...
+
 
