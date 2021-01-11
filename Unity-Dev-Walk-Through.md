@@ -19,4 +19,8 @@ Just a temp page to illustrate how to click through a scenario.
   * Select Hire->Larry to hire an IT guy
 * Click the Play button to start playing the scenario in real time
 * When prompted, click the "Attack Log" button to display the attack logs
+* Right-click on a PC->Configure and enable the `NoEmailAttachmentExecute` policy.
+* Select the second workstation and enable the same policy.
+* When prompted, Configure both PC's to enable the `NoExternalSoftware` policy.
+
 
