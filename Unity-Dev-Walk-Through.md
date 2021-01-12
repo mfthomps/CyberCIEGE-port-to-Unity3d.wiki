@@ -22,7 +22,9 @@ Just a temp page to illustrate how to click through a scenario.
 * Right-click on a PC->Configure and enable the `NoEmailAttachmentExecute` policy.
 * Select the second workstation and enable the same policy.
 * When prompted, Configure both PC's to enable the `NoExternalSoftware` policy.
-
+* When prompted, assign some training to both Users by right-clicking on a User for the menu->Configure. 
+* Click on one of the three training level button. 
+* Do the same for the other User (use the User drop down or right-click on the other User).
 ...
 
 
