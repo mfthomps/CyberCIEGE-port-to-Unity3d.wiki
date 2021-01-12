@@ -25,6 +25,8 @@ Just a temp page to illustrate how to click through a scenario.
 * When prompted, assign some training to both Users by right-clicking on a User for the menu->Configure. 
 * Click on one of the three training level button. 
 * Do the same for the other User (use the User drop down or right-click on the other User).
+* When prompted to adjust the _physical security_, right-click for the menu -> Zones -> Entire Office to view the Zone Configuration
+* Select one of the `KeyLock`, `CipherLock`, or `SmartLock` options.
 ...
 
 
