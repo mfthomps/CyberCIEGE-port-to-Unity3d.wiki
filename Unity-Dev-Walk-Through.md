@@ -1,3 +1,5 @@
+_Outdated documentation, left here for legacy_
+
 Just a temp page to illustrate how to click through a scenario.
 
 * Play the `player2` scene.
